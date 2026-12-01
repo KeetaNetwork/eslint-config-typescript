@@ -1,8 +1,27 @@
 {
 	"name": "@keetanetwork/eslint-config-typescript",
 	"version": "1.4.9",
-	"description": "KeetaNetwork Typescript Eslint Config",
-	"repository": "https://github.com/keetanetwork/eslint-config-typescript.git",
+	"description": "Keeta Network's shared ESLint flat config for TypeScript: strict type-checked typescript-eslint rules, @stylistic formatting and package.json checks.",
+	"keywords": [
+		"eslint",
+		"eslintconfig",
+		"eslint-config",
+		"eslint-flat-config",
+		"typescript",
+		"typescript-eslint",
+		"stylistic",
+		"lint",
+		"keeta",
+		"keeta-network"
+	],
+	"homepage": "https://github.com/KeetaNetwork/eslint-config-typescript#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/KeetaNetwork/eslint-config-typescript.git"
+	},
+	"bugs": {
+		"url": "https://github.com/KeetaNetwork/eslint-config-typescript/issues"
+	},
 	"main": "index.js",
 	"author": "@ezraripps",
 	"license": "ISC",
