@@ -1,6 +1,6 @@
 {
 	"name": "@keetanetwork/eslint-config-typescript",
-	"version": "1.4.9",
+	"version": "1.4.10",
 	"description": "Keeta Network's shared ESLint flat config for TypeScript: strict type-checked typescript-eslint rules, @stylistic formatting and package.json checks.",
 	"keywords": [
 		"eslint",
