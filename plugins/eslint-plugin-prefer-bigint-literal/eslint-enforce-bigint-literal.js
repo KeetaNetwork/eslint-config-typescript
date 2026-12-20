@@ -32,16 +32,16 @@ function needsParens(node) {
 }
 
 module.exports = {
-  meta: {
-      type: "problem",
-      docs: {
-        description: "Prefer BigInt literals over BigInt() constructor",
-      },
-      fixable: "code",
-      schema: []
-  },
-  create(context) {
-    return {
+	meta: {
+		type: "problem",
+		docs: {
+			description: "Prefer BigInt literals over BigInt() constructor"
+		},
+		fixable: "code",
+		schema: []
+	},
+	create(context) {
+		return{
 			CallExpression(node) {
 				if (
 					node.callee.type === "Identifier" &&
@@ -84,18 +84,18 @@ module.exports = {
 						example = Number.isInteger(arg.value) ? `${negative ? '-' : ''}${BigInt(arg.value)}n` : null;
 					}
 					const exampleText = example === null ? '' : ` (e.g. ${example})`;
-          context.report({
-            node,
-            message: `Use BigInt literal syntax${exampleText} instead of BigInt(${negative ? '-' : ''}${raw}).`,
-            fix(fixer) {
-              if (!canFix) {
-                return(null);
-              }
-              return(fixer.replaceText(node, replacement));
-            }
-          });
+					context.report({
+						node,
+						message: `Use BigInt literal syntax${exampleText} instead of BigInt(${negative ? '-' : ''}${raw}).`,
+						fix(fixer) {
+							if (!canFix) {
+								return(null);
+							}
+							return(fixer.replaceText(node, replacement));
+						}
+					});
 				}
 			}
 		};
-  }
+	}
 };
