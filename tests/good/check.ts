@@ -18,3 +18,14 @@ const bigintHex = 0x1n;
 const bigintStr = '1';
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 const bigintFromStr = BigInt(bigintStr);
+
+// Defaulting with an if statement is allowed in place of "??="
+function withDefault(input?: number) {
+	let value = input;
+	if (value === undefined) {
+		value = 1;
+	}
+	return(value);
+}
+
+withDefault();
