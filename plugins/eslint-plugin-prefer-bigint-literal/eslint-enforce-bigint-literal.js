@@ -74,12 +74,25 @@ module.exports = {
 					if (negative && needsParens(node)) {
 						replacement = `(${replacement})`;
 					}
+					/*
+					 * When the raw text cannot be reused, suggest the literal for the
+					 * value BigInt() actually receives; leave the example out when
+					 * BigInt() would throw (fractions, Infinity)
+					 */
+					let example = `${negative ? '-' : ''}${raw}n`;
+					if (!canFix) {
+						example = Number.isInteger(arg.value) ? `${negative ? '-' : ''}${BigInt(arg.value)}n` : null;
+					}
+					const exampleText = example === null ? '' : ` (e.g. ${example})`;
           context.report({
             node,
-            message: `Use BigInt literal syntax (e.g. ${negative ? '-' : ''}${raw}n) instead of BigInt(${negative ? '-' : ''}${raw}).`,
-            fix: canFix ? function(fixer) {
+            message: `Use BigInt literal syntax${exampleText} instead of BigInt(${negative ? '-' : ''}${raw}).`,
+            fix(fixer) {
+              if (!canFix) {
+                return(null);
+              }
               return(fixer.replaceText(node, replacement));
-            } : null
+            }
           });
 				}
 			}
