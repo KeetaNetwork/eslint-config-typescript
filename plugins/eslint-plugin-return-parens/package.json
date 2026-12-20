@@ -17,7 +17,7 @@
   "bugs": "https://github.com/NandoSangenetto/eslint-plugin-return-parens/issues",
   "license": "MIT",
   "devDependencies": {
-    "eslint": "9.13.0"
+    "eslint": "9.39.5"
   },
   "peerDependencies": {
     "eslint": ">=9.0.0"

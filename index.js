@@ -92,6 +92,13 @@ export default [
 			'@typescript-eslint/no-misused-promises': ['error', {
 				'checksVoidReturn': false
 			}],
+			/*
+			* Allow defaulting a value with an if statement
+			* ("if (x === undefined) { x = y; }") instead of requiring "??="
+			*/
+			'@typescript-eslint/prefer-nullish-coalescing': ['error', {
+				'ignoreIfStatements': true
+			}],
 			'curly': 'error',
 			'spaced-comment': ['error', 'always', {
 				'block': {
