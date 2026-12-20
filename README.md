@@ -15,6 +15,8 @@ lint with it.
   `stylisticTypeChecked`, plus `consistent-type-imports`,
   `switch-exhaustiveness-check`, `return-await` (`always`) and no type
   assertions (`consistent-type-assertions`: `never`).
+  `prefer-nullish-coalescing` still accepts an `if` statement that sets a
+  default (`if (x === undefined) { x = y; }`).
 - **Formatting** with `@stylistic`: tab indentation, no trailing commas,
   no space before function parentheses, `return(value)` and `throw(error)`
   without a space.
@@ -27,10 +29,10 @@ lint with it.
 ## Installation
 
 ```bash
-npm install --save-dev @keetanetwork/eslint-config-typescript eslint@9.13.0 typescript@~5.6.3
+npm install --save-dev @keetanetwork/eslint-config-typescript eslint@9.39.5 typescript@5.9.3
 ```
 
-`eslint` and `typescript` are peer dependencies.
+`eslint` (`^9.39.0`) and `typescript` (`^5.6.3`) are peer dependencies.
 
 ## Usage
 
