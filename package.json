@@ -1,6 +1,6 @@
 {
 	"name": "@keetanetwork/eslint-config-typescript",
-	"version": "1.4.10",
+	"version": "1.4.11",
 	"description": "Keeta Network's shared ESLint flat config for TypeScript: strict type-checked typescript-eslint rules, @stylistic formatting and package.json checks.",
 	"keywords": [
 		"eslint",
@@ -35,25 +35,25 @@
 		"make:distclean": "make distclean"
 	},
 	"devDependencies": {
-		"@eslint/js": "9.13.0",
+		"@eslint/js": "9.39.5",
 		"@types/eslint__js": "8.42.3",
-		"@types/node": "20.16.11",
-		"typescript": "5.6.3"
+		"@types/node": "24.19.5",
+		"typescript": "5.9.3"
 	},
 	"dependencies": {
-		"@stylistic/eslint-plugin": "2.10.0",
-		"@typescript-eslint/eslint-plugin": "8.12.2",
-		"@typescript-eslint/parser": "8.12.2",
-		"eslint": "9.13.0",
-		"eslint-plugin-import": "2.31.0",
-		"eslint-plugin-package-json-dependencies": "1.0.18",
+		"@stylistic/eslint-plugin": "2.13.0",
+		"@typescript-eslint/eslint-plugin": "8.76.0",
+		"@typescript-eslint/parser": "8.76.0",
+		"eslint": "9.39.5",
+		"eslint-plugin-import": "2.32.0",
+		"eslint-plugin-package-json-dependencies": "1.0.20",
 		"eslint-plugin-prefer-bigint-literal": "file:plugins/eslint-plugin-prefer-bigint-literal",
 		"eslint-plugin-return-parens": "file:plugins/eslint-plugin-return-parens",
-		"typescript-eslint": "8.12.2"
+		"typescript-eslint": "8.76.0"
 	},
 	"peerDependencies": {
-		"eslint": "9.13.0",
-		"typescript": "~5.6.3"
+		"eslint": "^9.39.0",
+		"typescript": "^5.6.3"
 	},
 	"engines": {
 		"node": "^24.24.0"
